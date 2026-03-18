@@ -1,0 +1,3 @@
+private_predicate,private_label,external_property,external_label,alignment_type,comment
+http://example.org/mykb/sourceURL,source URL,http://www.wikidata.org/entity/P854,reference URL,equivalentProperty,Both properties refer to the URL of a source or reference.
+http://example.org/mykb/mentionedIn,mentioned in,http://www.wikidata.org/entity/P1441,present in work,subPropertyOf,The private predicate is corpus-specific and narrower in meaning than the Wikidata property.

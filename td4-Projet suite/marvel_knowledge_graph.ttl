@@ -1,0 +1,22 @@
+@prefix mvl: <http://marvel.info/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+mvl:Character a rdfs:Class ;
+    rdfs:label "Character"@en ;
+    rdfs:comment "Individus dotés de pouvoirs ou d'une identité civile." .
+
+mvl:Location a rdfs:Class ;
+    rdfs:label "Location"@en ;
+    rdfs:comment "Lieux géographiques ou royaumes (Wakanda, Asgard)." .
+
+mvl:Organization a rdfs:Class ;
+    rdfs:label "Organization"@en ;
+    rdfs:comment "Groupes structurés (Avengers, Hydra, S.H.I.E.L.D)." .
+
+mvl:Power a rdfs:Class ;
+    rdfs:label "Power"@en ;
+    rdfs:comment "Capacités spéciales ou technologies." .
+
+mvl:isAllyOf a owl:SymmetricProperty .
+

@@ -1,0 +1,928 @@
+entity,type,source_url
+Tony Stark,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Howard Stark,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Afghanistan,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+U.S.,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Stark,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+the Ten Rings,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Ho Yinsen,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Yinsen,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Tony,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+James Rhodes,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Stark Industries,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Pepper Potts,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Obadiah Stane,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Stane,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Stark,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Potts,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Tony Stark’s,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Howard Stark’s,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Iron Monger,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Justin Hammer,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Aldrich Killian,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Ivan Vanko,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Starks,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Loki,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Thor,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Avengers,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+each day,DATE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+every single day,DATE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Happy Hogan,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Hogan,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+M.I.T.,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Steve,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Peter Parker,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Super Hero,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Peter,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Nick Fury,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+the Avengers Initiative,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Russia,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Vanko,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+America,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+RT,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Natalie Rushman,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+the day,DATE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+the World Security Council,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Emil Blonsky,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Fury,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Thaddeus “Thunderbolt” Ross,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Blonsky,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Ross,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Captain America’s,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+New York,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Manhattan,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Killian,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Hydra,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+the Scarlet Witch,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+The Scarlet Witch,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Johannesburg,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+South Africa,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Sokovia,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Pepper,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Bucky Barnes,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+T’Chaka,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Barnes,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Helmut Zemo,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Bucky,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Zemo,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+the Winter Soldier’s,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+many years earlier,DATE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Rhodes,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+New York City,GPE,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Guardians of the Galaxy,ORG,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Star-Lord,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Drax,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Mantis,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Nebula,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Strange,PERSON,https://www.marvel.com/characters/iron-man-tony-stark/on-screen
+Bucky Barnes,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the U.S. Army,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the dark days,DATE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Abraham Erskine,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Army,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Super-Soldier,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Erskine,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Germany,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Hydra,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Barnes,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the Red Skull,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Howard Stark,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the Red Skull’s,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the 1940s,DATE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Steve Rogers’,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Johann Schmidt,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Schmidt,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Hitler,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+The Red Skull,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Arnim Zola,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Zola,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Captain America’s,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+modern-day,DATE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Loki,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Georges Batroc,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Brock Rumlow,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Crossbones,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+James Buchanan “Bucky” Barnes,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+New York,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Axis,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Peggy Carter,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the present day,DATE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Carter,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Sharon Carter,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Peggy,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Avengers,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Natasha Romanoff,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Romanoff,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Sam Wilson,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Howling Commandos,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the United States,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+America,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Peggy Carter’s,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Steve Roger’s,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Nick Fury’s,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Avengers Initiative,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Thor,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Howard,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Phil Coulson,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+USAF,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Wilson,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the Winter Soldier,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Cap,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Bucky,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Roger,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Wanda,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Pietro Maximoff,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Stark,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Pietro,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+United Nations,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Steve,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Sharon,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+United Nation,ORG,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+T’Chaka,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the Black Panther,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+T’Challa,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Helmut Zemo,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Zemo,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+years before,DATE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Tony,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+the next two years,DATE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Maximoff,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Vision,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Scotland,GPE,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+Banner,PERSON,https://www.marvel.com/characters/captain-america-steve-rogers/on-screen
+1500 years ago,DATE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Odin,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Frigga,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Asgard,GPE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Thor,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+the day,DATE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Loki,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+the Frost Giants,ORG,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Jane Foster,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Erik Selvig,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+New Mexico,GPE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Mjolnir,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Midgard,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Avengers,ORG,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Hela,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Eitri,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Nidavellir,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Groot,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Laufey,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Surtur,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Malekith,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Sakaar,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Heimdall,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Sif,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Volstagg,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Fandral,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Hogun,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+the years,DATE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Jane Foster’s,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Foster,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Banner,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Valkyrie,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Korg,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Rocket,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+New York,GPE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Asgard,ORG,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Hydra,ORG,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+the Scarlet Witch,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Vision,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Norway,GPE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Stormbreaker,PERSON,https://www.marvel.com/characters/thor-thor-odinson/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Betty Ross,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Virginia University,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Ross,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+the U.S. Army,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Banner,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Army,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+the years,DATE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Avengers,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Natasha Romanoff,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+the Black Widow,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Harlem,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+New York,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Avenger,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Loki,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Hydra,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Iron Man’s,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Thor,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+U. S.,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Betty,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Romanoff,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+The Black Widow,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Stark,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+five years,DATE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Brazil,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Samuel Sterns,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+U.S.,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Milwaukee,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Emil Blonsky,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Culver University,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Blonsky,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Sterns,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Nick Fury,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+India,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Avengers Initiative,ORG,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Tony Stark’s,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Wanda Maximoff,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+South Africa,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Clint Barton,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Natasha,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Sakaar,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+two years,DATE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Asgard,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Hela,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Valkyrie,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Fenris,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Heimdall,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Strange,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+New York City,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Wong,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Cap,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Vision,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Shuri,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+the Black Panther,PERSON,https://www.marvel.com/characters/hulk-bruce-banner/on-screen
+Natasha Romanoff,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+KGB,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+the Black Widow,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Captain America's,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Glock,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Romanoff,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+the Black Widow's,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+more recent years,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Ivan Vanko,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Justin Hammer,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Chitauri,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+HYDRA,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Wolfgang von Strucker,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Helmut Zemo,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Loki,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Natasha,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Avengers,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Sam Wilson,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Clint Barton,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Natasha Romanoff's,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+The Black Widow,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Nick Fury,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Fury,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Barton,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Thor,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Scarlet Witch,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Vision,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+War Machine,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Winter Soldier,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Black Panther,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+the Dora Milaje,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Arnim Zola,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+1984,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+the Red Room,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+this era,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Bucky Barnes,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+the Winter Soldier,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Several years back,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Widow,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Natalie Rushman,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Stark Industries,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Stark,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Monaco,GPE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Two years later,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Phil Coulson,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+India,GPE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Banner,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+New York,GPE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+A few years,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Georges Batroc,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Steve Roger’s,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Senate,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+a year later,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Wanda Maximoff’s,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+two years,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+State,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Thaddeus Ross,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+the United Nations,ORG,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Barnes,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Ross,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Corvus Glaive,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Scotland,GPE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Cap,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+James Rhodes,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+several years,DATE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Dora Milaje,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Rocket,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Groot,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+Okoye,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+M’Baku,PERSON,https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Thor,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Natasha Romanoff,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+S.H.I.E.L.D,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Nick Fury,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+the Avengers Initiative,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Avengers,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Loki,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Clint,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Chitauri,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+HYDRA,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Avenger,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Clint Barton,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+S.H.I.E.L.D.-issued,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Barton,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Chitauri,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Ulysses Klaue,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+the Winter Soldier,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Maria Hill,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Phil Coulson,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Natasha,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Fury,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Ant-Man,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+War Machine,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Maximoff,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Scarlet Witch,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Avenger,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Pietro Maximoff,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Quicksilver,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Laura,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Cooper,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Lila,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Nathaniel,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Pietro,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Laura Barton,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Puente Antiguo,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+New Mexico,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Coulson,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+a year later,DATE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Erik Selvig,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Selvig,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Hill,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Stuttgart,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Germany,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Romanoff,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+America,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Widow,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+New York City,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Asgard,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Three years later,DATE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Wolfgang von Strucker,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Pietro Maximoff’s,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Helen Cho,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Johannesburg,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+von Strucker,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Wanda Maximoff,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Scarlet Witch’s,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Seoul,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Cho,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Stark,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Banner,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+JARVIS,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Vision,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Wanda,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Bartons,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Nathaniel Pietro Barton,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Lagos,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+the United Nations,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Scott Lang,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Wilson,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Barnes,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Berlin,GPE,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+the Winter Soldiers,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Helmut Zemo,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Iron Man’s,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Lang,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Raft,ORG,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Clint Barton’s,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/hawkeye-clint-barton/on-screen
+Scott Lang,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Maggie Lang,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Cassie,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Scott,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+VistaCorp,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+three years,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Lang,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Luis,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hank Pym,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Pym,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hope van Dyne,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hank Pym’s,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Darren Cross,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+van Dyne,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hank,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hope,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Janet,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+decades earlier,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+U.S.,GPE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Ant-Man,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Stark Industries,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Tony,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Avengers,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Cross,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Pym Technologies,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Kurt,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Dave,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hydra,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Pym,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Ant-Man’s,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Bucky Barnes,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Berlin,GPE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Germany,GPE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Stark,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Barnes,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Scarlet Witch,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Captain America’s,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Cap,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+two years,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Cassie Lang,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Scott Lang’s,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Maggie,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Jim Paxton,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Jimmy Woo,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+FBI,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Janet van Dyne,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Days,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+only days,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Sonny Burch,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Wasp,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Sonny,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Ghost,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Bill Foster,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Bill,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Elihas Starr,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+San Francisco,GPE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+X-Con Security Consultants,ORG,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+five years,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+half a decade,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Thaos,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Nebula,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Rocket,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Steve,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Bruce,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+2012,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Loki,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+1970,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+2014,DATE,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+War Machine and Rocket,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Giant-Man,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Tony Stark’s,PERSON,https://www.marvel.com/characters/ant-man-scott-lang/on-screen
+Janet Van Dyne,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Henry “Hank” Pym,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Pym,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Van Dyne,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Jan,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Ant-Man,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Super Hero,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Hank,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Wasp,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Iron Man,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Thor,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Hulk,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Loki,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+The Avengers,ORG,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Hank Pym’s,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Janet Van Dyne’s,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+the years,DATE,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Jennifer Walters,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Captain America,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Nadia,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Hank Pym,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Giant Man,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Goliath,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Egghead,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Whirlwind,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Ultron,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Van Dyne’s,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Avenger,ORG,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Nefaria,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Avengers,ORG,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+her twenty-third,DATE,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Yellowjacket,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Paladin,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Tony Stark,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+a year,DATE,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Hawkeye,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Steve Rogers,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Stark,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Skrull,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Captain America’s,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Avenger Unity Squad,ORG,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Havok,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Kang,PERSON,https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics
+Stephen Strange,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Nepal,GPE,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Mordo,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Strange,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+the Ancient One,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+The Ancient One,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Kaecilius,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Dormammu,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Ebony Maw,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Cull Obsidian,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Wong,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+the Ancient One’s,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+New York City,GPE,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Christine Palmer,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Peter Parker,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Guardians of the Galaxy,ORG,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Star-Lord,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Drax,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Mantis,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Nebula,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+his months,DATE,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+New York,GPE,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Lucian,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Metro-General Hospital,ORG,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Christine,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Nicodemus West,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Thor,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Loki,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Odin,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Stark,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Stephen,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Maw,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Parker,PERSON,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+the Guardians of the Galaxy,ORG,https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen
+Wanda Maximoff,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Pietro,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+days,DATE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Stark,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Years later,DATE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+HYDRA,ORG,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Wolfgang von Strucker,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Loki,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Wanda,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Avenger,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Avengers,ORG,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Wanda Maximoff’s,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Vision,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Proxima Midnight,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Corvus Glaive,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Okoye,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Pietro Maximoff,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+von Strucker,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Maximoff,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Thor,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+War Machine,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Baron von Strucker,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Strucker,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+South Africa,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Banner,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Maximoffs,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Seoul,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Helen Cho,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Cho,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Sokovia,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+New York,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Lagos,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Brock Rumlow,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Crossbones,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Rumlow,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+the United Nations,ORG,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Cap,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Barton,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Berlin,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Captain America’s,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Widow,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+James “Rhodey” Rhodes,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Bucky Barnes,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Scotland,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Glaive,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+James Rhodes,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Shuri,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Five years,DATE,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Avenger,ORG,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Pepper Potts,PERSON,https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+T’Challa,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Black Panther,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+T’Chaka,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Vienna,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Austria,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Helmut Zemo,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Bucky Barnes,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the Winter Soldier,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the Black Panther’s,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the Black Panther,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Ulysses Klaue,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Erik Killmonger,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Klaue,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Killmonger,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Helmut Zemo’s,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Avengers,ORG,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Zemo,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Vision,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Ramonda,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Shuri,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Nakia,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Okoye,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the Dora Milaje,ORG,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Okoye,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+W’Kabi,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Everett K. Ross,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Sam Wilson,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Barnes,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Wilson,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Iron Man’s,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Hydra,ORG,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Stark,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Days later,DATE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+M’Baku,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+The Black Panther,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the Museum of Great Britain,ORG,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+South Korea,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+CIA,ORG,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Ross,PERSON,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the United States,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the Jabari Tribe,GPE,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+the United Nations,ORG,https://www.marvel.com/characters/black-panther-t-challa/on-screen
+Peter Parker,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+May Parker,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Parker,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Spider-Man’s,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+May,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+"Queens, New York",GPE,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Stark,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Peter Parker’s,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Peter,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Parker,ORG,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Stark,ORG,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Super Villain,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Adrian Toomes,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Toomes,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Vulture,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Herman Schultz,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Shocker,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Jackson Brice,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Mac Gargan,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Gargan,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+New York’s,GPE,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Iron Man’s,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+the Midtown School of Science and Technology,ORG,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Ned,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Liz,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Germany,GPE,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+the Winter Soldier,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Ant-Man,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+New York,GPE,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Washington D.C.,GPE,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Tony Stark’s,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Avengers,ORG,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Strange,PERSON,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+the Guardians of the Galaxy,ORG,https://www.marvel.com/characters/spider-man-peter-parker/on-screen
+Loki,PERSON,https://www.marvel.com/characters/loki/on-screen
+Asgard,GPE,https://www.marvel.com/characters/loki/on-screen
+Odinson,PERSON,https://www.marvel.com/characters/loki/on-screen
+Jotunheim,GPE,https://www.marvel.com/characters/loki/on-screen
+Odin,PERSON,https://www.marvel.com/characters/loki/on-screen
+Frigga,PERSON,https://www.marvel.com/characters/loki/on-screen
+Thor,PERSON,https://www.marvel.com/characters/loki/on-screen
+Ages ago,DATE,https://www.marvel.com/characters/loki/on-screen
+Laufey,PERSON,https://www.marvel.com/characters/loki/on-screen
+the Frost Giants,ORG,https://www.marvel.com/characters/loki/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/loki/on-screen
+Gungnir,PERSON,https://www.marvel.com/characters/loki/on-screen
+Allfather,PERSON,https://www.marvel.com/characters/loki/on-screen
+Sif,PERSON,https://www.marvel.com/characters/loki/on-screen
+Volstagg,PERSON,https://www.marvel.com/characters/loki/on-screen
+Fandral,PERSON,https://www.marvel.com/characters/loki/on-screen
+Hogun,PERSON,https://www.marvel.com/characters/loki/on-screen
+Heimdall,PERSON,https://www.marvel.com/characters/loki/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/loki/on-screen
+Nick Fury,PERSON,https://www.marvel.com/characters/loki/on-screen
+Maria Hill,PERSON,https://www.marvel.com/characters/loki/on-screen
+Phillip Coulson,PERSON,https://www.marvel.com/characters/loki/on-screen
+Avengers,ORG,https://www.marvel.com/characters/loki/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/loki/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/loki/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/loki/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/loki/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/loki/on-screen
+Falcon,PERSON,https://www.marvel.com/characters/loki/on-screen
+Vision,PERSON,https://www.marvel.com/characters/loki/on-screen
+Scarlet Witch,PERSON,https://www.marvel.com/characters/loki/on-screen
+Malekith,PERSON,https://www.marvel.com/characters/loki/on-screen
+Hela,PERSON,https://www.marvel.com/characters/loki/on-screen
+Jane Foster,PERSON,https://www.marvel.com/characters/loki/on-screen
+Corvus Glaive,PERSON,https://www.marvel.com/characters/loki/on-screen
+Proxima Midnight,PERSON,https://www.marvel.com/characters/loki/on-screen
+Ebony Maw,PERSON,https://www.marvel.com/characters/loki/on-screen
+Cull Obsidian,PERSON,https://www.marvel.com/characters/loki/on-screen
+Clint Barton,PERSON,https://www.marvel.com/characters/loki/on-screen
+Erik Selvig,PERSON,https://www.marvel.com/characters/loki/on-screen
+Valkyrie,PERSON,https://www.marvel.com/characters/loki/on-screen
+Loki Laufeyson,PERSON,https://www.marvel.com/characters/loki/on-screen
+the day,DATE,https://www.marvel.com/characters/loki/on-screen
+Jotun,PERSON,https://www.marvel.com/characters/loki/on-screen
+Jotuns,PERSON,https://www.marvel.com/characters/loki/on-screen
+HYDRA,ORG,https://www.marvel.com/characters/loki/on-screen
+Selvig,PERSON,https://www.marvel.com/characters/loki/on-screen
+Director Fury,PERSON,https://www.marvel.com/characters/loki/on-screen
+New York City,GPE,https://www.marvel.com/characters/loki/on-screen
+Kurse,PERSON,https://www.marvel.com/characters/loki/on-screen
+Surtur,PERSON,https://www.marvel.com/characters/loki/on-screen
+the God of Thunder,PERSON,https://www.marvel.com/characters/loki/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/loki/on-screen
+Strange,PERSON,https://www.marvel.com/characters/loki/on-screen
+Norway,GPE,https://www.marvel.com/characters/loki/on-screen
+"Scrapper 142,",PERSON,https://www.marvel.com/characters/loki/on-screen
+Grandmaster,PERSON,https://www.marvel.com/characters/loki/on-screen
+Revengers,PERSON,https://www.marvel.com/characters/loki/on-screen
+Thanos,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Eitri,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Nebula,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Gamora,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Guardians of the Galaxy,ORG,https://www.marvel.com/characters/thanos/on-screen
+Drax,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Nova Corps,ORG,https://www.marvel.com/characters/thanos/on-screen
+Heimdall,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Loki,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Thor,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Peter Quill,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Avengers,ORG,https://www.marvel.com/characters/thanos/on-screen
+Doctor Strange,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Spider-Man,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Black Panther,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Titan,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Ronan,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Ebony Maw,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Proxima Midnight,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Corvus Glaive,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Cull Obsidian,PERSON,https://www.marvel.com/characters/thanos/on-screen
+the Children of Thanos,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Maw,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Asgard,GPE,https://www.marvel.com/characters/thanos/on-screen
+Xandar,GPE,https://www.marvel.com/characters/thanos/on-screen
+the Nova Corps,ORG,https://www.marvel.com/characters/thanos/on-screen
+the Red Skull,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/thanos/on-screen
+the Guardians of the Galaxy,ORG,https://www.marvel.com/characters/thanos/on-screen
+Star-Lord’s,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Strange,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Wakanda,GPE,https://www.marvel.com/characters/thanos/on-screen
+the Scarlet Witch,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Vision,PERSON,https://www.marvel.com/characters/thanos/on-screen
+Tony Stark,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Ultron,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Loki,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Bruce Banner,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Stark,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Avengers,ORG,https://www.marvel.com/characters/ultron/on-screen
+Vision,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Wanda,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Pietro Maximoff,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Ulysses Klaue,PERSON,https://www.marvel.com/characters/ultron/on-screen
+HYDRA,ORG,https://www.marvel.com/characters/ultron/on-screen
+Sokovia,GPE,https://www.marvel.com/characters/ultron/on-screen
+Thor,PERSON,https://www.marvel.com/characters/ultron/on-screen
+a few days,DATE,https://www.marvel.com/characters/ultron/on-screen
+Banner,PERSON,https://www.marvel.com/characters/ultron/on-screen
+The Ultron Program,ORG,https://www.marvel.com/characters/ultron/on-screen
+Tony,PERSON,https://www.marvel.com/characters/ultron/on-screen
+JARVIS,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Ultron,ORG,https://www.marvel.com/characters/ultron/on-screen
+Maria Hill,PERSON,https://www.marvel.com/characters/ultron/on-screen
+James Rhodes,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Iron Legion,ORG,https://www.marvel.com/characters/ultron/on-screen
+Maximoff,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Wanda Maximoff,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Strucker,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Scarlet Witch,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Captain America,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Black Widow,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Hulk,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Quicksilver,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Helen Cho,PERSON,https://www.marvel.com/characters/ultron/on-screen
+U-Gin Genetic Research Lab,ORG,https://www.marvel.com/characters/ultron/on-screen
+Seoul,GPE,https://www.marvel.com/characters/ultron/on-screen
+South Korea,GPE,https://www.marvel.com/characters/ultron/on-screen
+Cho,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Hawkeye,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Steve Rogers,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Rogers,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Mjolnir,PERSON,https://www.marvel.com/characters/ultron/on-screen
+Iron Man,PERSON,https://www.marvel.com/characters/ultron/on-screen
+S.H.I.E.L.D.,ORG,https://www.marvel.com/characters/ultron/on-screen
+Black Widow’s,PERSON,https://www.marvel.com/characters/ultron/on-screen
