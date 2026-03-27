@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# Données volumineuses (fournir lien de téléchargement)
+data/full/
+*.nt
+*.owl
+expanded_kb_step4.ttl
+
+# Cache
+.sparql_cache.json
+*.cache
+
+# Modèles KGE (trop lourds)
+*.pt
+*.ckpt
+checkpoints/
+trained_models/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+
+# Logs
+*.log
+logs/
+
+# Résultats temporaires
+eval_results.json
+result.json

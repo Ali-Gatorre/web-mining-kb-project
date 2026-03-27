@@ -1,0 +1,30 @@
+# ── Web Scraping & NER ────────────────────────────────────────
+httpx>=0.27.0
+trafilatura>=1.8.0
+spacy>=3.7.0
+# After install: python -m spacy download en_core_web_trf
+
+# ── RDF / Knowledge Graph ─────────────────────────────────────
+rdflib>=7.0.0
+SPARQLWrapper>=2.0.0
+
+# ── Ontology & Reasoning (SWRL) ───────────────────────────────
+owlready2>=0.46
+
+# ── Knowledge Graph Embedding ─────────────────────────────────
+pykeen>=1.10.0
+torch>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# ── RAG / LLM ─────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Visualisation ─────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ── Utilitaires ───────────────────────────────────────────────
+pandas>=2.0.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
