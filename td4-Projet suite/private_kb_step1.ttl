@@ -38,8 +38,7 @@ ent:a-year a ex:DateEntity ;
 
 ent:a-year-later a ex:DateEntity ;
     rdfs:label "a year later"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:abraham-erskine a ex:Person ;
     rdfs:label "Abraham Erskine"^^xsd:string ;
@@ -68,16 +67,12 @@ ent:allfather a ex:Person ;
 ent:america a ex:Person,
         ex:Place ;
     rdfs:label "America"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
         page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:ant-man a ex:Person ;
     rdfs:label "Ant-Man"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:ant-mans a ex:Person ;
     rdfs:label "Ant-Man’s"^^xsd:string ;
@@ -85,22 +80,16 @@ ent:ant-mans a ex:Person ;
 
 ent:army a ex:Organization ;
     rdfs:label "Army"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:arnim-zola a ex:Person ;
     rdfs:label "Arnim Zola"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:asgard a ex:Organization,
         ex:Place ;
     rdfs:label "Asgard"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:austria a ex:Place ;
     rdfs:label "Austria"^^xsd:string ;
@@ -110,9 +99,7 @@ ent:avenger a ex:Organization,
         ex:Person ;
     rdfs:label "Avenger"^^xsd:string ;
     ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:avenger-unity-squad a ex:Organization ;
     rdfs:label "Avenger Unity Squad"^^xsd:string ;
@@ -120,25 +107,11 @@ ent:avenger-unity-squad a ex:Organization ;
 
 ent:avengers a ex:Organization ;
     rdfs:label "Avengers"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:avengers-initiative a ex:Organization ;
     rdfs:label "Avengers Initiative"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:axis a ex:Organization ;
     rdfs:label "Axis"^^xsd:string ;
@@ -146,22 +119,11 @@ ent:axis a ex:Organization ;
 
 ent:banner a ex:Person ;
     rdfs:label "Banner"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:barnes a ex:Person ;
     rdfs:label "Barnes"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:baron-von-strucker a ex:Person ;
     rdfs:label "Baron von Strucker"^^xsd:string ;
@@ -169,9 +131,7 @@ ent:baron-von-strucker a ex:Person ;
 
 ent:barton a ex:Person ;
     rdfs:label "Barton"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:bartons a ex:Person ;
     rdfs:label "Bartons"^^xsd:string ;
@@ -179,9 +139,7 @@ ent:bartons a ex:Person ;
 
 ent:berlin a ex:Place ;
     rdfs:label "Berlin"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:betty a ex:Person ;
     rdfs:label "Betty"^^xsd:string ;
@@ -201,20 +159,11 @@ ent:bill-foster a ex:Person ;
 
 ent:black-panther a ex:Person ;
     rdfs:label "Black Panther"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:black-widow a ex:Person ;
     rdfs:label "Black Widow"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:black-widows a ex:Person ;
     rdfs:label "Black Widow’s"^^xsd:string ;
@@ -222,8 +171,7 @@ ent:black-widows a ex:Person ;
 
 ent:blonsky a ex:Person ;
     rdfs:label "Blonsky"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:brazil a ex:Place ;
     rdfs:label "Brazil"^^xsd:string ;
@@ -231,8 +179,7 @@ ent:brazil a ex:Place ;
 
 ent:brock-rumlow a ex:Person ;
     rdfs:label "Brock Rumlow"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:bruce a ex:Person ;
     rdfs:label "Bruce"^^xsd:string ;
@@ -240,51 +187,23 @@ ent:bruce a ex:Person ;
 
 ent:bruce-banner a ex:Person ;
     rdfs:label "Bruce Banner"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:bucky a ex:Person ;
     rdfs:label "Bucky"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:bucky-barnes a ex:Person ;
     rdfs:label "Bucky Barnes"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:cap a ex:Person ;
     rdfs:label "Cap"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:captain-america a ex:Person ;
     rdfs:label "Captain America"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:captain-america-s a ex:Person ;
     rdfs:label "Captain America's"^^xsd:string ;
@@ -292,11 +211,7 @@ ent:captain-america-s a ex:Person ;
 
 ent:captain-americas a ex:Person ;
     rdfs:label "Captain America’s"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:carter a ex:Person ;
     rdfs:label "Carter"^^xsd:string ;
@@ -318,9 +233,7 @@ ent:chitauri a ex:Organization,
 
 ent:cho a ex:Person ;
     rdfs:label "Cho"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:christine a ex:Person ;
     rdfs:label "Christine"^^xsd:string ;
@@ -340,10 +253,7 @@ ent:clint a ex:Person ;
 
 ent:clint-barton a ex:Person ;
     rdfs:label "Clint Barton"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:clint-bartons a ex:Person ;
     rdfs:label "Clint Barton’s"^^xsd:string ;
@@ -355,10 +265,7 @@ ent:cooper a ex:Person ;
 
 ent:corvus-glaive a ex:Person ;
     rdfs:label "Corvus Glaive"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:coulson a ex:Person ;
     rdfs:label "Coulson"^^xsd:string ;
@@ -370,14 +277,11 @@ ent:cross a ex:Person ;
 
 ent:crossbones a ex:Person ;
     rdfs:label "Crossbones"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:cull-obsidian a ex:Person ;
     rdfs:label "Cull Obsidian"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen .
 
 ent:culver-university a ex:Organization ;
     rdfs:label "Culver University"^^xsd:string ;
@@ -411,13 +315,7 @@ ent:director-fury a ex:Person ;
 
 ent:doctor-strange a ex:Person ;
     rdfs:label "Doctor Strange"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:dora-milaje a ex:Person ;
     rdfs:label "Dora Milaje"^^xsd:string ;
@@ -429,9 +327,7 @@ ent:dormammu a ex:Person ;
 
 ent:drax a ex:Person ;
     rdfs:label "Drax"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:each-day a ex:DateEntity ;
     rdfs:label "each day"^^xsd:string ;
@@ -439,9 +335,7 @@ ent:each-day a ex:DateEntity ;
 
 ent:ebony-maw a ex:Person ;
     rdfs:label "Ebony Maw"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen .
 
 ent:egghead a ex:Person ;
     rdfs:label "Egghead"^^xsd:string ;
@@ -449,8 +343,7 @@ ent:egghead a ex:Person ;
 
 ent:eitri a ex:Person ;
     rdfs:label "Eitri"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:elihas-starr a ex:Person ;
     rdfs:label "Elihas Starr"^^xsd:string ;
@@ -458,8 +351,7 @@ ent:elihas-starr a ex:Person ;
 
 ent:emil-blonsky a ex:Person ;
     rdfs:label "Emil Blonsky"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:erik-killmonger a ex:Person ;
     rdfs:label "Erik Killmonger"^^xsd:string ;
@@ -467,9 +359,7 @@ ent:erik-killmonger a ex:Person ;
 
 ent:erik-selvig a ex:Person ;
     rdfs:label "Erik Selvig"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:erskine a ex:Person ;
     rdfs:label "Erskine"^^xsd:string ;
@@ -485,19 +375,11 @@ ent:every-single-day a ex:DateEntity ;
 
 ent:falcon a ex:Person ;
     rdfs:label "Falcon"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:fandral a ex:Person ;
     rdfs:label "Fandral"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:fbi a ex:Organization ;
     rdfs:label "FBI"^^xsd:string ;
@@ -510,8 +392,7 @@ ent:fenris a ex:Person ;
 ent:five-years a ex:DateEntity ;
     rdfs:label "Five years"^^xsd:string,
         "five years"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
         page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
 
 ent:foster a ex:Person ;
@@ -520,14 +401,11 @@ ent:foster a ex:Person ;
 
 ent:frigga a ex:Person ;
     rdfs:label "Frigga"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:fury a ex:Person ;
     rdfs:label "Fury"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:gamora a ex:Person ;
     rdfs:label "Gamora"^^xsd:string ;
@@ -539,15 +417,11 @@ ent:gargan a ex:Person ;
 
 ent:georges-batroc a ex:Person ;
     rdfs:label "Georges Batroc"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:germany a ex:Place ;
     rdfs:label "Germany"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:ghost a ex:Person ;
     rdfs:label "Ghost"^^xsd:string ;
@@ -577,14 +451,11 @@ ent:grandmaster a ex:Person ;
 
 ent:groot a ex:Person ;
     rdfs:label "Groot"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:guardians-of-the-galaxy a ex:Organization ;
     rdfs:label "Guardians of the Galaxy"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:gungnir a ex:Person ;
     rdfs:label "Gungnir"^^xsd:string ;
@@ -596,18 +467,15 @@ ent:half-a-decade a ex:DateEntity ;
 
 ent:hank a ex:Person ;
     rdfs:label "Hank"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen .
 
 ent:hank-pym a ex:Person ;
     rdfs:label "Hank Pym"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen .
 
 ent:hank-pyms a ex:Person ;
     rdfs:label "Hank Pym’s"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen .
 
 ent:happy-hogan a ex:Person ;
     rdfs:label "Happy Hogan"^^xsd:string ;
@@ -623,43 +491,23 @@ ent:havok a ex:Person ;
 
 ent:hawkeye a ex:Person ;
     rdfs:label "Hawkeye"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:heimdall a ex:Person ;
     rdfs:label "Heimdall"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:hela a ex:Person ;
     rdfs:label "Hela"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:helen-cho a ex:Person ;
     rdfs:label "Helen Cho"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:helmut-zemo a ex:Person ;
     rdfs:label "Helmut Zemo"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:helmut-zemos a ex:Person ;
     rdfs:label "Helmut Zemo’s"^^xsd:string ;
@@ -699,8 +547,7 @@ ent:hogan a ex:Person ;
 
 ent:hogun a ex:Person ;
     rdfs:label "Hogun"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:hope a ex:Person ;
     rdfs:label "Hope"^^xsd:string ;
@@ -716,8 +563,7 @@ ent:howard a ex:Person ;
 
 ent:howard-stark a ex:Person ;
     rdfs:label "Howard Stark"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:howard-starks a ex:Person ;
     rdfs:label "Howard Stark’s"^^xsd:string ;
@@ -729,39 +575,17 @@ ent:howling-commandos a ex:Organization ;
 
 ent:hulk a ex:Person ;
     rdfs:label "Hulk"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:hydra a ex:Organization ;
     rdfs:label "HYDRA"^^xsd:string,
         "Hydra"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
+        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:india a ex:Place ;
     rdfs:label "India"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:iron-legion a ex:Organization ;
     rdfs:label "Iron Legion"^^xsd:string ;
@@ -769,28 +593,11 @@ ent:iron-legion a ex:Organization ;
 
 ent:iron-man a ex:Person ;
     rdfs:label "Iron Man"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:iron-mans a ex:Person ;
     rdfs:label "Iron Man’s"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:iron-monger a ex:Person ;
     rdfs:label "Iron Monger"^^xsd:string ;
@@ -798,8 +605,7 @@ ent:iron-monger a ex:Person ;
 
 ent:ivan-vanko a ex:Person ;
     rdfs:label "Ivan Vanko"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:jackson-brice a ex:Person ;
     rdfs:label "Jackson Brice"^^xsd:string ;
@@ -811,10 +617,7 @@ ent:james-buchanan-bucky-barnes a ex:Person ;
 
 ent:james-rhodes a ex:Person ;
     rdfs:label "James Rhodes"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:james-rhodey-rhodes a ex:Person ;
     rdfs:label "James “Rhodey” Rhodes"^^xsd:string ;
@@ -826,8 +629,7 @@ ent:jan a ex:Person ;
 
 ent:jane-foster a ex:Person ;
     rdfs:label "Jane Foster"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:jane-fosters a ex:Person ;
     rdfs:label "Jane Foster’s"^^xsd:string ;
@@ -849,8 +651,7 @@ ent:janet-van-dynes a ex:Person ;
 
 ent:jarvis a ex:Person ;
     rdfs:label "JARVIS"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:jennifer-walters a ex:Person ;
     rdfs:label "Jennifer Walters"^^xsd:string ;
@@ -870,8 +671,7 @@ ent:johann-schmidt a ex:Person ;
 
 ent:johannesburg a ex:Place ;
     rdfs:label "Johannesburg"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:jotun a ex:Person ;
     rdfs:label "Jotun"^^xsd:string ;
@@ -887,8 +687,7 @@ ent:jotuns a ex:Person ;
 
 ent:justin-hammer a ex:Person ;
     rdfs:label "Justin Hammer"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:kaecilius a ex:Person ;
     rdfs:label "Kaecilius"^^xsd:string ;
@@ -928,18 +727,15 @@ ent:kurt a ex:Person ;
 
 ent:lagos a ex:Place ;
     rdfs:label "Lagos"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:lang a ex:Person ;
     rdfs:label "Lang"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:laufey a ex:Person ;
     rdfs:label "Laufey"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:laura a ex:Person ;
     rdfs:label "Laura"^^xsd:string ;
@@ -959,19 +755,7 @@ ent:liz a ex:Person ;
 
 ent:loki a ex:Person ;
     rdfs:label "Loki"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:loki-laufeyson a ex:Person ;
     rdfs:label "Loki Laufeyson"^^xsd:string ;
@@ -1003,8 +787,7 @@ ent:maggie-lang a ex:Person ;
 
 ent:malekith a ex:Person ;
     rdfs:label "Malekith"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:manhattan a ex:Place ;
     rdfs:label "Manhattan"^^xsd:string ;
@@ -1012,8 +795,7 @@ ent:manhattan a ex:Place ;
 
 ent:mantis a ex:Person ;
     rdfs:label "Mantis"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:many-years-earlier a ex:DateEntity ;
     rdfs:label "many years earlier"^^xsd:string ;
@@ -1021,21 +803,15 @@ ent:many-years-earlier a ex:DateEntity ;
 
 ent:maria-hill a ex:Person ;
     rdfs:label "Maria Hill"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:maw a ex:Person ;
     rdfs:label "Maw"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen .
 
 ent:maximoff a ex:Person ;
     rdfs:label "Maximoff"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:maximoffs a ex:Person ;
     rdfs:label "Maximoffs"^^xsd:string ;
@@ -1051,8 +827,7 @@ ent:may-parker a ex:Person ;
 
 ent:mbaku a ex:Person ;
     rdfs:label "M’Baku"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:metro-general-hospital a ex:Organization ;
     rdfs:label "Metro-General Hospital"^^xsd:string ;
@@ -1068,8 +843,7 @@ ent:milwaukee a ex:Place ;
 
 ent:mjolnir a ex:Person ;
     rdfs:label "Mjolnir"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:modern-day a ex:DateEntity ;
     rdfs:label "modern-day"^^xsd:string ;
@@ -1097,21 +871,15 @@ ent:nakia a ex:Person ;
 
 ent:natalie-rushman a ex:Person ;
     rdfs:label "Natalie Rushman"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:natasha a ex:Person ;
     rdfs:label "Natasha"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:natasha-romanoff a ex:Person ;
     rdfs:label "Natasha Romanoff"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:natasha-romanoff-s a ex:Person ;
     rdfs:label "Natasha Romanoff's"^^xsd:string ;
@@ -1127,10 +895,7 @@ ent:nathaniel-pietro-barton a ex:Person ;
 
 ent:nebula a ex:Person ;
     rdfs:label "Nebula"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:ned a ex:Person ;
     rdfs:label "Ned"^^xsd:string ;
@@ -1146,27 +911,15 @@ ent:nepal a ex:Place ;
 
 ent:new-mexico a ex:Place ;
     rdfs:label "New Mexico"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:new-york a ex:Place ;
     rdfs:label "New York"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:new-york-city a ex:Place ;
     rdfs:label "New York City"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:new-yorks a ex:Place ;
     rdfs:label "New York’s"^^xsd:string ;
@@ -1174,11 +927,7 @@ ent:new-yorks a ex:Place ;
 
 ent:nick-fury a ex:Person ;
     rdfs:label "Nick Fury"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:nick-furys a ex:Person ;
     rdfs:label "Nick Fury’s"^^xsd:string ;
@@ -1194,8 +943,7 @@ ent:nidavellir a ex:Person ;
 
 ent:norway a ex:Place ;
     rdfs:label "Norway"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:nova-corps a ex:Organization ;
     rdfs:label "Nova Corps"^^xsd:string ;
@@ -1207,9 +955,7 @@ ent:obadiah-stane a ex:Person ;
 
 ent:odin a ex:Person ;
     rdfs:label "Odin"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:odinson a ex:Person ;
     rdfs:label "Odinson"^^xsd:string ;
@@ -1219,8 +965,7 @@ ent:okoye a ex:Person,
         ex:Place ;
     rdfs:label "Okoye"^^xsd:string ;
     ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:only-days a ex:DateEntity ;
     rdfs:label "only days"^^xsd:string ;
@@ -1254,19 +999,15 @@ ent:pepper a ex:Person ;
 
 ent:pepper-potts a ex:Person ;
     rdfs:label "Pepper Potts"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:peter a ex:Person ;
     rdfs:label "Peter"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:peter-parker a ex:Person ;
     rdfs:label "Peter Parker"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:peter-parkers a ex:Person ;
     rdfs:label "Peter Parker’s"^^xsd:string ;
@@ -1278,9 +1019,7 @@ ent:peter-quill a ex:Person ;
 
 ent:phil-coulson a ex:Person ;
     rdfs:label "Phil Coulson"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:phillip-coulson a ex:Person ;
     rdfs:label "Phillip Coulson"^^xsd:string ;
@@ -1288,16 +1027,11 @@ ent:phillip-coulson a ex:Person ;
 
 ent:pietro a ex:Person ;
     rdfs:label "Pietro"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:pietro-maximoff a ex:Person ;
     rdfs:label "Pietro Maximoff"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:pietro-maximoffs a ex:Person ;
     rdfs:label "Pietro Maximoff’s"^^xsd:string ;
@@ -1309,9 +1043,7 @@ ent:potts a ex:Person ;
 
 ent:proxima-midnight a ex:Person ;
     rdfs:label "Proxima Midnight"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
 
 ent:puente-antiguo a ex:Place ;
     rdfs:label "Puente Antiguo"^^xsd:string ;
@@ -1320,8 +1052,7 @@ ent:puente-antiguo a ex:Place ;
 ent:pym a ex:Organization,
         ex:Person ;
     rdfs:label "Pym"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen .
 
 ent:pym-technologies a ex:Organization ;
     rdfs:label "Pym Technologies"^^xsd:string ;
@@ -1333,8 +1064,7 @@ ent:queens-new-york a ex:Place ;
 
 ent:quicksilver a ex:Person ;
     rdfs:label "Quicksilver"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:raft a ex:Organization ;
     rdfs:label "Raft"^^xsd:string ;
@@ -1354,9 +1084,7 @@ ent:rhodes a ex:Person ;
 
 ent:rocket a ex:Person ;
     rdfs:label "Rocket"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:roger a ex:Person ;
     rdfs:label "Roger"^^xsd:string ;
@@ -1364,21 +1092,11 @@ ent:roger a ex:Person ;
 
 ent:rogers a ex:Person ;
     rdfs:label "Rogers"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:romanoff a ex:Person ;
     rdfs:label "Romanoff"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:ronan a ex:Person ;
     rdfs:label "Ronan"^^xsd:string ;
@@ -1386,10 +1104,11 @@ ent:ronan a ex:Person ;
 
 ent:ross a ex:Person ;
     rdfs:label "Ross"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+
+ent:rt a ex:Organization ;
+    rdfs:label "RT"^^xsd:string ;
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:rumlow a ex:Person ;
     rdfs:label "Rumlow"^^xsd:string ;
@@ -1402,14 +1121,8 @@ ent:russia a ex:Place ;
 ent:s-h-i-e-l-d a ex:Organization ;
     rdfs:label "S.H.I.E.L.D"^^xsd:string,
         "S.H.I.E.L.D."^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
+        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:s-h-i-e-l-d-issued a ex:Organization ;
     rdfs:label "S.H.I.E.L.D.-issued"^^xsd:string ;
@@ -1423,9 +1136,7 @@ ent:sakaar a ex:Person,
 
 ent:sam-wilson a ex:Person ;
     rdfs:label "Sam Wilson"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:samuel-sterns a ex:Person ;
     rdfs:label "Samuel Sterns"^^xsd:string ;
@@ -1437,11 +1148,7 @@ ent:san-francisco a ex:Place ;
 
 ent:scarlet-witch a ex:Person ;
     rdfs:label "Scarlet Witch"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:scarlet-witchs a ex:Person ;
     rdfs:label "Scarlet Witch’s"^^xsd:string ;
@@ -1453,9 +1160,7 @@ ent:schmidt a ex:Person ;
 
 ent:scotland a ex:Place ;
     rdfs:label "Scotland"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:scott a ex:Person ;
     rdfs:label "Scott"^^xsd:string ;
@@ -1463,8 +1168,7 @@ ent:scott a ex:Person ;
 
 ent:scott-lang a ex:Person ;
     rdfs:label "Scott Lang"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:scott-langs a ex:Person ;
     rdfs:label "Scott Lang’s"^^xsd:string ;
@@ -1476,8 +1180,7 @@ ent:scrapper-142 a ex:Person ;
 
 ent:selvig a ex:Person ;
     rdfs:label "Selvig"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:senate a ex:Organization ;
     rdfs:label "Senate"^^xsd:string ;
@@ -1485,9 +1188,7 @@ ent:senate a ex:Organization ;
 
 ent:seoul a ex:Place ;
     rdfs:label "Seoul"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:several-years a ex:DateEntity ;
     rdfs:label "several years"^^xsd:string ;
@@ -1511,14 +1212,11 @@ ent:shocker a ex:Person ;
 
 ent:shuri a ex:Person ;
     rdfs:label "Shuri"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:sif a ex:Person ;
     rdfs:label "Sif"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:skrull a ex:Person ;
     rdfs:label "Skrull"^^xsd:string ;
@@ -1527,14 +1225,7 @@ ent:skrull a ex:Person ;
 ent:sokovia a ex:Person,
         ex:Place ;
     rdfs:label "Sokovia"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:sonny a ex:Person ;
     rdfs:label "Sonny"^^xsd:string ;
@@ -1546,24 +1237,15 @@ ent:sonny-burch a ex:Person ;
 
 ent:south-africa a ex:Place ;
     rdfs:label "South Africa"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:south-korea a ex:Place ;
     rdfs:label "South Korea"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen .
 
 ent:spider-man a ex:Person ;
     rdfs:label "Spider-Man"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:spider-mans a ex:Person ;
     rdfs:label "Spider-Man’s"^^xsd:string ;
@@ -1575,8 +1257,7 @@ ent:stane a ex:Person ;
 
 ent:star-lord a ex:Person ;
     rdfs:label "Star-Lord"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:star-lords a ex:Person ;
     rdfs:label "Star-Lord’s"^^xsd:string ;
@@ -1585,24 +1266,11 @@ ent:star-lords a ex:Person ;
 ent:stark a ex:Organization,
         ex:Person ;
     rdfs:label "Stark"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:stark-industries a ex:Organization ;
     rdfs:label "Stark Industries"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:starks a ex:Person ;
     rdfs:label "Starks"^^xsd:string ;
@@ -1626,22 +1294,14 @@ ent:sterns a ex:Person ;
 
 ent:steve a ex:Person ;
     rdfs:label "Steve"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:steve-rogers a ex:Person ;
     rdfs:label "Steve Rogers"^^xsd:string,
         "Steve Rogers’"^^xsd:string,
         "Steve Roger’s"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
+        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:stormbreaker a ex:Person ;
     rdfs:label "Stormbreaker"^^xsd:string ;
@@ -1649,17 +1309,11 @@ ent:stormbreaker a ex:Person ;
 
 ent:strange a ex:Person ;
     rdfs:label "Strange"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:strucker a ex:Person ;
     rdfs:label "Strucker"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
 
 ent:stuttgart a ex:Place ;
     rdfs:label "Stuttgart"^^xsd:string ;
@@ -1667,8 +1321,7 @@ ent:stuttgart a ex:Place ;
 
 ent:super-hero a ex:Person ;
     rdfs:label "Super Hero"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:super-soldier a ex:Organization ;
     rdfs:label "Super-Soldier"^^xsd:string ;
@@ -1680,19 +1333,15 @@ ent:super-villain a ex:Person ;
 
 ent:surtur a ex:Person ;
     rdfs:label "Surtur"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:tchaka a ex:Person ;
     rdfs:label "T’Chaka"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:tchalla a ex:Person ;
     rdfs:label "T’Challa"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:thaddeus-ross a ex:Person ;
     rdfs:label "Thaddeus Ross"^^xsd:string ;
@@ -1704,19 +1353,7 @@ ent:thaddeus-thunderbolt-ross a ex:Person ;
 
 ent:thanos a ex:Person ;
     rdfs:label "Thanos"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:thaos a ex:Person ;
     rdfs:label "Thaos"^^xsd:string ;
@@ -1741,15 +1378,13 @@ ent:the-avengers a ex:Organization ;
 
 ent:the-avengers-initiative a ex:Organization ;
     rdfs:label "the Avengers Initiative"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:the-black-panther a ex:Person ;
     rdfs:label "The Black Panther"^^xsd:string,
         "the Black Panther"^^xsd:string ;
     ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:the-black-panthers a ex:Person ;
     rdfs:label "the Black Panther’s"^^xsd:string ;
@@ -1758,8 +1393,7 @@ ent:the-black-panthers a ex:Person ;
 ent:the-black-widow a ex:Person ;
     rdfs:label "The Black Widow"^^xsd:string,
         "the Black Widow"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:the-black-widow-s a ex:Person ;
     rdfs:label "the Black Widow's"^^xsd:string ;
@@ -1775,9 +1409,7 @@ ent:the-dark-days a ex:DateEntity ;
 
 ent:the-day a ex:DateEntity ;
     rdfs:label "the day"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:the-dora-milaje a ex:Organization,
         ex:Person ;
@@ -1787,8 +1419,7 @@ ent:the-dora-milaje a ex:Organization,
 
 ent:the-frost-giants a ex:Organization ;
     rdfs:label "the Frost Giants"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:the-god-of-thunder a ex:Person ;
     rdfs:label "the God of Thunder"^^xsd:string ;
@@ -1796,9 +1427,7 @@ ent:the-god-of-thunder a ex:Person ;
 
 ent:the-guardians-of-the-galaxy a ex:Organization ;
     rdfs:label "the Guardians of the Galaxy"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen .
 
 ent:the-jabari-tribe a ex:Place ;
     rdfs:label "the Jabari Tribe"^^xsd:string ;
@@ -1831,8 +1460,7 @@ ent:the-red-room a ex:Organization ;
 ent:the-red-skull a ex:Person ;
     rdfs:label "The Red Skull"^^xsd:string,
         "the Red Skull"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:the-red-skulls a ex:Person ;
     rdfs:label "the Red Skull’s"^^xsd:string ;
@@ -1841,9 +1469,7 @@ ent:the-red-skulls a ex:Person ;
 ent:the-scarlet-witch a ex:Person ;
     rdfs:label "The Scarlet Witch"^^xsd:string,
         "the Scarlet Witch"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:the-ten-rings a ex:Organization ;
     rdfs:label "the Ten Rings"^^xsd:string ;
@@ -1851,8 +1477,7 @@ ent:the-ten-rings a ex:Organization ;
 
 ent:the-u-s-army a ex:Organization ;
     rdfs:label "the U.S. Army"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:the-ultron-program a ex:Organization ;
     rdfs:label "The Ultron Program"^^xsd:string ;
@@ -1860,23 +1485,15 @@ ent:the-ultron-program a ex:Organization ;
 
 ent:the-united-nations a ex:Organization ;
     rdfs:label "the United Nations"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:the-united-states a ex:Place ;
     rdfs:label "the United States"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:the-winter-soldier a ex:Person ;
     rdfs:label "the Winter Soldier"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:the-winter-soldiers a ex:Organization,
         ex:Person ;
@@ -1891,9 +1508,7 @@ ent:the-world-security-council a ex:Organization ;
 
 ent:the-years a ex:DateEntity ;
     rdfs:label "the years"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:this-era a ex:DateEntity ;
     rdfs:label "this era"^^xsd:string ;
@@ -1901,18 +1516,7 @@ ent:this-era a ex:DateEntity ;
 
 ent:thor a ex:Person ;
     rdfs:label "Thor"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:three-years a ex:DateEntity ;
     rdfs:label "three years"^^xsd:string ;
@@ -1928,32 +1532,15 @@ ent:titan a ex:Person ;
 
 ent:tony a ex:Person ;
     rdfs:label "Tony"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:tony-stark a ex:Person ;
     rdfs:label "Tony Stark"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:tony-starks a ex:Person ;
     rdfs:label "Tony Stark’s"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:toomes a ex:Person ;
     rdfs:label "Toomes"^^xsd:string ;
@@ -1961,9 +1548,7 @@ ent:toomes a ex:Person ;
 
 ent:two-years a ex:DateEntity ;
     rdfs:label "two years"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:two-years-later a ex:DateEntity ;
     rdfs:label "Two years later"^^xsd:string ;
@@ -1976,28 +1561,18 @@ ent:u-gin-genetic-research-lab a ex:Organization ;
 ent:u-s a ex:Place ;
     rdfs:label "U. S."^^xsd:string,
         "U.S."^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
         page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:ultron a ex:Organization,
         ex:Person ;
     rdfs:label "Ultron"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen,
+        page:https-www-marvel-com-characters-ultron-on-screen .
 
 ent:ulysses-klaue a ex:Person ;
     rdfs:label "Ulysses Klaue"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:united-nation a ex:Organization ;
     rdfs:label "United Nation"^^xsd:string ;
@@ -2013,9 +1588,7 @@ ent:usaf a ex:Organization ;
 
 ent:valkyrie a ex:Person ;
     rdfs:label "Valkyrie"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:van-dyne a ex:Person ;
     rdfs:label "Van Dyne"^^xsd:string,
@@ -2041,16 +1614,7 @@ ent:virginia-university a ex:Organization ;
 
 ent:vision a ex:Person ;
     rdfs:label "Vision"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:vistacorp a ex:Organization ;
     rdfs:label "VistaCorp"^^xsd:string ;
@@ -2058,13 +1622,11 @@ ent:vistacorp a ex:Organization ;
 
 ent:volstagg a ex:Person ;
     rdfs:label "Volstagg"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-loki-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
 
 ent:von-strucker a ex:Person ;
     rdfs:label "von Strucker"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
 
 ent:vulture a ex:Person ;
     rdfs:label "Vulture"^^xsd:string ;
@@ -2072,38 +1634,23 @@ ent:vulture a ex:Person ;
 
 ent:wakanda a ex:Place ;
     rdfs:label "Wakanda"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-thanos-on-screen,
-        page:https-www-marvel-com-characters-thor-thor-odinson-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:wanda a ex:Person ;
     rdfs:label "Wanda"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:wanda-maximoff a ex:Person ;
     rdfs:label "Wanda Maximoff"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen,
-        page:https-www-marvel-com-characters-ultron-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:wanda-maximoffs a ex:Person ;
     rdfs:label "Wanda Maximoff’s"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:war-machine a ex:Person ;
     rdfs:label "War Machine"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:war-machine-and-rocket a ex:Person ;
     rdfs:label "War Machine and Rocket"^^xsd:string ;
@@ -2115,8 +1662,7 @@ ent:washington-d-c a ex:Place ;
 
 ent:wasp a ex:Person ;
     rdfs:label "Wasp"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen,
-        page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics .
+    ex:mentionedIn page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen .
 
 ent:whirlwind a ex:Person ;
     rdfs:label "Whirlwind"^^xsd:string ;
@@ -2124,15 +1670,11 @@ ent:whirlwind a ex:Person ;
 
 ent:widow a ex:Person ;
     rdfs:label "Widow"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:wilson a ex:Person ;
     rdfs:label "Wilson"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
 ent:winter-soldier a ex:Person ;
     rdfs:label "Winter Soldier"^^xsd:string ;
@@ -2144,14 +1686,11 @@ ent:wkabi a ex:Person ;
 
 ent:wolfgang-von-strucker a ex:Person ;
     rdfs:label "Wolfgang von Strucker"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen,
-        page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen,
-        page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen .
 
 ent:wong a ex:Person ;
     rdfs:label "Wong"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen,
-        page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen .
 
 ent:x-con-security-consultants a ex:Organization ;
     rdfs:label "X-Con Security Consultants"^^xsd:string ;
@@ -2179,46 +1718,41 @@ ent:yinsen a ex:Person ;
 
 ent:zemo a ex:Person ;
     rdfs:label "Zemo"^^xsd:string ;
-    ex:mentionedIn page:https-www-marvel-com-characters-black-panther-t-challa-on-screen,
-        page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen,
-        page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
+    ex:mentionedIn page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen .
 
 ent:zola a ex:Person ;
     rdfs:label "Zola"^^xsd:string ;
     ex:mentionedIn page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen .
 
-page:https-www-marvel-com-characters-thanos-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/thanos/on-screen"^^xsd:anyURI .
-
-page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/spider-man-peter-parker/on-screen"^^xsd:anyURI .
-
-page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen"^^xsd:anyURI .
-
 page:https-www-marvel-com-characters-ultron-on-screen a ex:WebPage ;
     ex:sourceURL "https://www.marvel.com/characters/ultron/on-screen"^^xsd:anyURI .
 
-page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics"^^xsd:anyURI .
-
-page:https-www-marvel-com-characters-black-panther-t-challa-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/black-panther-t-challa/on-screen"^^xsd:anyURI .
-
-page:https-www-marvel-com-characters-thor-thor-odinson-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/thor-thor-odinson/on-screen"^^xsd:anyURI .
-
-page:https-www-marvel-com-characters-loki-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/loki/on-screen"^^xsd:anyURI .
-
-page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/hulk-bruce-banner/on-screen"^^xsd:anyURI .
+page:https-www-marvel-com-characters-thanos-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/thanos/on-screen"^^xsd:anyURI .
 
 page:https-www-marvel-com-characters-scarlet-witch-wanda-maximoff-on-screen a ex:WebPage ;
     ex:sourceURL "https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/on-screen"^^xsd:anyURI .
 
-page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/ant-man-scott-lang/on-screen"^^xsd:anyURI .
+page:https-www-marvel-com-characters-loki-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/loki/on-screen"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-black-panther-t-challa-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/black-panther-t-challa/on-screen"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-doctor-strange-stephen-strange-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/doctor-strange-stephen-strange/on-screen"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-spider-man-peter-parker-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/spider-man-peter-parker/on-screen"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-wasp-janet-van-dyne-in-comics a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/wasp-janet-van-dyne/in-comics"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-hulk-bruce-banner-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/hulk-bruce-banner/on-screen"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-thor-thor-odinson-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/thor-thor-odinson/on-screen"^^xsd:anyURI .
 
 page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen a ex:WebPage ;
     ex:sourceURL "https://www.marvel.com/characters/black-widow-natasha-romanoff/on-screen"^^xsd:anyURI .
@@ -2226,9 +1760,12 @@ page:https-www-marvel-com-characters-black-widow-natasha-romanoff-on-screen a ex
 page:https-www-marvel-com-characters-hawkeye-clint-barton-on-screen a ex:WebPage ;
     ex:sourceURL "https://www.marvel.com/characters/hawkeye-clint-barton/on-screen"^^xsd:anyURI .
 
-page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen a ex:WebPage ;
-    ex:sourceURL "https://www.marvel.com/characters/iron-man-tony-stark/on-screen"^^xsd:anyURI .
+page:https-www-marvel-com-characters-ant-man-scott-lang-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/ant-man-scott-lang/on-screen"^^xsd:anyURI .
 
 page:https-www-marvel-com-characters-captain-america-steve-rogers-on-screen a ex:WebPage ;
     ex:sourceURL "https://www.marvel.com/characters/captain-america-steve-rogers/on-screen"^^xsd:anyURI .
+
+page:https-www-marvel-com-characters-iron-man-tony-stark-on-screen a ex:WebPage ;
+    ex:sourceURL "https://www.marvel.com/characters/iron-man-tony-stark/on-screen"^^xsd:anyURI .
 
